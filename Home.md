@@ -11,7 +11,7 @@ So, with this lib you need:
 
 In a simple case you need no extra code. For more complex scenarios you may extent Entity class with your features or add field processing functions.
 
-See details in Wiki.
+[Documentaton]
 
 ## Installation
 In the Composer storage. Just add proper require section:
