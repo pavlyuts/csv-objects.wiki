@@ -11,7 +11,7 @@ So, with this lib you need:
 
 In a simple case you need no extra code. For more complex scenarios you may extent Entity class with your features or add field processing functions.
 
-[Documentaton]
+[[Documentaton]]
 
 ## Installation
 In the Composer storage. Just add proper require section:
@@ -19,7 +19,7 @@ In the Composer storage. Just add proper require section:
     "require": {
         "pavlyuts/portabilling": "*"
     }
-It is a good idea to fix the version you use. Don't use next wersion without review, I can't promose backward compatibility even will try to keep it. Please, review the [changelog](https://github.com/pavlyuts/portabilling/blob/master/CHANGELOG.md) before to change used version.
+It is a good idea to fix the version you use. Don't use next wersion without review, I can't promose backward compatibility even will try to keep it. Please, review the [changelog](https://github.com/pavlyuts/csv-objects/blob/master/CHANGELOG.md) before to change used version.
 
 ## Dependencies
 - php: >=7.1
