@@ -13,3 +13,7 @@ Data types define processing of data field while import and export.
 | type | Type constant | Extra options used | Description |
 | ---- | ------------- | :----------------- | :---------- |
 | `text` | `TYPE_TEXT` | | Default type, values handled "as is" | 
+| `number` | `TYPE_NUMBER` | `format` | Integer or float value |
+| `date` | `TYPE_DATE` | `format`, `zone` | Datetime value |
+| `const` | `TYPE_CONST` | `value` | The field is a pre-defined constant |
+| `custom` | `TYPE_CUSTOM` | any | Customefield, handled by custom class |   
