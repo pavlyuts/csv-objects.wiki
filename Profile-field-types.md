@@ -16,4 +16,4 @@ Data types define processing of data field while import and export.
 | `number` | `TYPE_NUMBER` | `format` | Integer or float value |
 | `date` | `TYPE_DATE` | `format`, `zone` | Datetime value |
 | `const` | `TYPE_CONST` | `value` | The field is a pre-defined constant |
-| `custom` | `TYPE_CUSTOM` | any | Customefield, handled by custom class |   
+| `custom` | `TYPE_CUSTOM` | `class` and any extra| Customefield, handled by custom class |   
