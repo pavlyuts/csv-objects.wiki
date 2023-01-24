@@ -52,3 +52,32 @@ Validaton depends of field type as follows
 | `const` | no validation, value ignored, not imported | no validation, value ignored, on export set default |
 | `custom` | [[by call CustomClass::validateCSV()\|Custom field class]] | [[by call CustomClass::validatePHP()\|Custom field class]] |
 
+# Problems handling
+
+On data errors, it may throws:
+- `CSVObjectsDataException` for general data problems
+- `CSVObjectsStrictException` for 'strict' mode problems.
+Strict exception extends Data exception, so be catched as data exception type.
+
+As you catch exception $ex, `$ex->getMessage()` wil return general error descrition.
+
+On multiple errors, `$ex->getProblems()` **may** return (if available) accumulated problems array if multiple checks failed:
+```
+$problms = [
+    [
+        'error' => "Problem message",
+        'type' => 'data',
+        'rows' => [3,4],
+    ],
+    [
+        'error' => "Problem message",
+        'type' => 'strict',
+        'rows' => [7,9],
+    ],
+];
+```
+Each array record have keyed fields:
+- `error` - Text of error description
+- `type` - Either 'data' or 'strict' depending of failed check type
+- `rows` - array of original CSV dataset row indeces if available, **counitng from zero**
+
