@@ -1,5 +1,9 @@
 # Profile-based multistring CSV objects handling library
 
+***
+# Warning: the documantation is not up to the code for now, I will rework it
+***
+
 ## Purpose
 There a lot of scenarions for CSV format used to export/import structured documents with more complex structure: some of fields are document-level and repeated each row and other fields are row-level. The most common e[ample is an invoice: Csutomer ID and name, billing address and other header-level fields are repeating ech row while other columns contains invoice rows data like sell item, count and price.
 
